@@ -1,2 +1,2 @@
 # ADONAI
-The next big thing
+WHERE IT ALL COMES FROM!
